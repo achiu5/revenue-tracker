@@ -1,0 +1,91 @@
+.catchart {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-5);
+}
+
+.catchart__row {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: none;
+  padding: 0;
+  border-radius: var(--radius);
+}
+
+.catchart__row--clickable {
+  cursor: pointer;
+  margin: calc(var(--sp-2) * -1);
+  padding: var(--sp-2);
+  width: calc(100% + var(--sp-4));
+  transition: background var(--transition);
+}
+
+.catchart__row--clickable:hover {
+  background: var(--surface-hover);
+}
+
+.catchart__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sp-3);
+  margin-bottom: var(--sp-2);
+}
+
+.catchart__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+.catchart__swatch {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.catchart__amount {
+  font-size: var(--text-md);
+  font-weight: 600;
+  color: var(--ink-primary);
+  letter-spacing: var(--tracking-tight);
+}
+
+.catchart__track {
+  height: 8px;
+  background: var(--surface-sunken);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.catchart__bar {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 260ms cubic-bezier(0.4, 0, 0.2, 1);
+  min-width: 3px;
+}
+
+.catchart__meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: var(--sp-2);
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.catchart__dot {
+  color: var(--border-strong);
+}
+
+.catchart__share {
+  margin-left: auto;
+  color: var(--ink-secondary);
+  font-weight: 500;
+}

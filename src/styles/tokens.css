@@ -1,0 +1,230 @@
+/**
+ * Design tokens.
+ *
+ * Palette values come from a validated data-viz palette: the three series hues
+ * clear CVD separation and normal-vision floors in both light and dark modes
+ * (worst all-pairs deutan ΔE 9.2 light / 9.4 dark). Do not substitute a hue
+ * without re-validating the set.
+ *
+ * Aqua sits at 2.74:1 on the light surface, below the 3:1 bar, so every chart
+ * using it ships a direct text label — series colour never carries meaning on
+ * its own anywhere in this product.
+ */
+
+:root {
+  color-scheme: light;
+
+  /* --- Surfaces ------------------------------------------------------- */
+  --page: #f9f9f7;
+  --surface: #fcfcfb;
+  --surface-raised: #ffffff;
+  --surface-sunken: #f4f4f1;
+  --surface-hover: #f4f4f1;
+  --surface-active: #eeedea;
+
+  /* --- Ink ------------------------------------------------------------ */
+  --ink-primary: #0b0b0b;
+  --ink-secondary: #52514e;
+  --ink-muted: #898781;
+  --ink-inverse: #fcfcfb;
+
+  /* --- Lines ---------------------------------------------------------- */
+  --border: #e4e3dd;
+  --border-strong: #c3c2b7;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+
+  /* --- Accent (exactly one) ------------------------------------------- */
+  --accent: #2a78d6;
+  --accent-hover: #256abf;
+  --accent-subtle: #eaf2fd;
+  --accent-ring: rgba(42, 120, 214, 0.32);
+
+  /* --- Series --------------------------------------------------------- */
+  --series-missed: #2a78d6;
+  --series-hot: #eb6834;
+  --series-recovered: #1baf7a;
+  --series-missed-fill: rgba(42, 120, 214, 0.14);
+  --series-hot-fill: rgba(235, 104, 52, 0.14);
+
+  /* --- Sequential ramp (aging severity, light -> dark) ---------------- */
+  --ramp-1: #b7d3f6;
+  --ramp-2: #86b6ef;
+  --ramp-3: #5598e7;
+  --ramp-4: #2a78d6;
+  --ramp-5: #1c5cab;
+
+  /* --- Status (reserved; never reused as a series colour) ------------- */
+  --status-good: #0ca30c;
+  --status-good-text: #006300;
+  --status-good-bg: #e8f6e8;
+  --status-warning: #fab219;
+  --status-warning-text: #7a5200;
+  --status-warning-bg: #fdf3e0;
+  --status-serious: #ec835a;
+  --status-serious-text: #8a3d17;
+  --status-serious-bg: #fdeee7;
+  --status-critical: #d03b3b;
+  --status-critical-text: #a12222;
+  --status-critical-bg: #fbeaea;
+  --status-neutral-bg: #f0efec;
+  --status-neutral-text: #52514e;
+
+  /* --- Type ----------------------------------------------------------- */
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, monospace;
+
+  --text-2xs: 0.6875rem;  /* 11px — table meta, axis ticks */
+  --text-xs: 0.75rem;     /* 12px — labels, badges */
+  --text-sm: 0.8125rem;   /* 13px — table body, most UI */
+  --text-base: 0.875rem;  /* 14px — body copy */
+  --text-md: 1rem;        /* 16px — card headings */
+  --text-lg: 1.25rem;     /* 20px — secondary KPI values */
+  --text-xl: 1.75rem;     /* 28px — section figures */
+  --text-2xl: 2.5rem;     /* 40px — the primary KPI */
+
+  --tracking-tight: -0.018em;
+  --tracking-label: 0.04em;
+
+  /* --- Spacing (4px base) --------------------------------------------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+
+  /* --- Radius (restrained) -------------------------------------------- */
+  --radius-sm: 3px;
+  --radius: 5px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  /* --- Elevation (barely there) --------------------------------------- */
+  --shadow-sm: 0 1px 2px rgba(11, 11, 11, 0.04);
+  --shadow-md: 0 2px 6px rgba(11, 11, 11, 0.06), 0 1px 2px rgba(11, 11, 11, 0.04);
+  --shadow-lg: 0 8px 28px rgba(11, 11, 11, 0.12), 0 2px 6px rgba(11, 11, 11, 0.06);
+
+  /* --- Layout --------------------------------------------------------- */
+  --sidebar-width: 216px;
+  --header-height: 56px;
+  --content-max: 1400px;
+
+  --transition: 120ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --------------------------------------------------------------------- */
+/* Dark mode. Series hues are re-stepped for the dark surface, not flipped. */
+/* --------------------------------------------------------------------- */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+
+    --page: #0d0d0d;
+    --surface: #1a1a19;
+    --surface-raised: #212120;
+    --surface-sunken: #141413;
+    --surface-hover: #242423;
+    --surface-active: #2c2c2a;
+
+    --ink-primary: #ffffff;
+    --ink-secondary: #c3c2b7;
+    --ink-muted: #898781;
+    --ink-inverse: #0b0b0b;
+
+    --border: #2c2c2a;
+    --border-strong: #383835;
+    --grid: #2c2c2a;
+    --axis: #383835;
+
+    --accent: #3987e5;
+    --accent-hover: #5598e7;
+    --accent-subtle: #16233a;
+    --accent-ring: rgba(57, 135, 229, 0.4);
+
+    --series-missed: #3987e5;
+    --series-hot: #d95926;
+    --series-recovered: #199e70;
+    --series-missed-fill: rgba(57, 135, 229, 0.18);
+    --series-hot-fill: rgba(217, 89, 38, 0.18);
+
+    --ramp-1: #184f95;
+    --ramp-2: #256abf;
+    --ramp-3: #2a78d6;
+    --ramp-4: #3987e5;
+    --ramp-5: #5598e7;
+
+    --status-good-text: #0ca30c;
+    --status-good-bg: #10240f;
+    --status-warning-text: #fab219;
+    --status-warning-bg: #2a1f06;
+    --status-serious-text: #ec835a;
+    --status-serious-bg: #2b1610;
+    --status-critical-text: #e66767;
+    --status-critical-bg: #2c1212;
+    --status-neutral-bg: #2c2c2a;
+    --status-neutral-text: #c3c2b7;
+
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+    --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Explicit toggle wins over the OS setting in both directions. */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --page: #0d0d0d;
+  --surface: #1a1a19;
+  --surface-raised: #212120;
+  --surface-sunken: #141413;
+  --surface-hover: #242423;
+  --surface-active: #2c2c2a;
+
+  --ink-primary: #ffffff;
+  --ink-secondary: #c3c2b7;
+  --ink-muted: #898781;
+  --ink-inverse: #0b0b0b;
+
+  --border: #2c2c2a;
+  --border-strong: #383835;
+  --grid: #2c2c2a;
+  --axis: #383835;
+
+  --accent: #3987e5;
+  --accent-hover: #5598e7;
+  --accent-subtle: #16233a;
+  --accent-ring: rgba(57, 135, 229, 0.4);
+
+  --series-missed: #3987e5;
+  --series-hot: #d95926;
+  --series-recovered: #199e70;
+  --series-missed-fill: rgba(57, 135, 229, 0.18);
+  --series-hot-fill: rgba(217, 89, 38, 0.18);
+
+  --ramp-1: #184f95;
+  --ramp-2: #256abf;
+  --ramp-3: #2a78d6;
+  --ramp-4: #3987e5;
+  --ramp-5: #5598e7;
+
+  --status-good-text: #0ca30c;
+  --status-good-bg: #10240f;
+  --status-warning-text: #fab219;
+  --status-warning-bg: #2a1f06;
+  --status-serious-text: #ec835a;
+  --status-serious-bg: #2b1610;
+  --status-critical-text: #e66767;
+  --status-critical-bg: #2c1212;
+  --status-neutral-bg: #2c2c2a;
+  --status-neutral-text: #c3c2b7;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 28px rgba(0, 0, 0, 0.6), 0 2px 6px rgba(0, 0, 0, 0.4);
+}
