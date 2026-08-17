@@ -1,0 +1,57 @@
+Date,Ticket,Name,FOSSE Name,Folio,Rate,Tax,Status
+1-Aug,103874,"Talal, Alandejan",,61333, $59.00 , $5.90 , resolved 
+1-Aug,103880,"Solomon, Glen",,51693, $59.00 , $5.90 , resolved 
+1-Aug,103883,"Bellkin, Hunter",,62445, $59.00 , $5.90 , resolved 
+1-Aug,103894,"Insa, Dasmane",,62656, $59.00 , $5.90 , resolved 
+1-Aug,103900,"Smivanadan, Terri",,62612, $59.00 , $5.90 , resolved 
+1-Aug,103902,"Philip, Karl",,57618, $59.00 , $5.90 , resolved 
+1-Aug,103827,"Brown, Brandon",,62150, $59.00 , $5.90 , resolved 
+2-Aug,100225,"Volkova, N",,60265, $59.00 , $5.90 , resolved 
+2-Aug,103924,"Horn, Amy",,56947, $59.00 , $5.90 , resolved 
+2-Aug,103927,"Myer, Lauren","Meyer, Andrew",59927, $59.00 , $5.90 , resolved 
+2-Aug,103927,"Myer, Lauren","Meyer, Andrew",59927, $59.00 , $5.90 , resolved 
+1-Aug,103845,"Coray, Annamenn","Madleinacoray, Annamena",59843, $59.00 , $5.90 , resolved 
+2-Aug,103845,"Coray, Annamenn","Madleinacoray, Annamena",59843, $59.00 , $5.90 , resolved 
+3-Aug,103845,"Coray, Annamenn","Madleinacoray, Annamena",59843, $59.00 , $5.90 , resolved 
+4-Aug,103845,"Coray, Annamenn","Madleinacoray, Annamena",59843, $59.00 , $5.90 , resolved 
+4-Aug,103878,"Zhao, Xingzhi","Zhao, Michael",61571, $59.00 , $5.90 , resolved 
+4-Aug,103967,"Khan Tandeebh, Jack",,57655, $59.00 , $5.90 , resolved 
+5-Aug,103967,"Khan Tandeebh, Jack",,63040, $59.00 , $5.90 , resolved 
+5-Aug,103960,"Kelly, Martha","Marta, Kelly",58252, $59.00 , $5.90 , resolved 
+6-Aug,502143,"Burns, John","Burns, Daniel",61081, $59.00 , $5.90 , resolved 
+8-Aug,502218,"Aimares, Serena","Bleier, Serena",91611, $59.00 , $5.90 , resolved 
+7-Aug,502175,"Bryant, James","Michael, Bytnar",61094, $59.00 , $5.90 , resolved 
+6-Aug,103336,"Marshey, Isua","Varshney, Isha",57529, $59.00 , $5.90 , resolved 
+9-Aug,502230,"Chang, Shyam","Chary, Shyam",58597, $59.00 , $5.90 , resolved 
+9-Aug,502226,"Pham, An","An, Pham",54417, $59.00 , $5.90 , resolved 
+8-Aug,502184,"Dosthuizen, Scott","Wall, Lisa",59244, $59.00 , $5.90 , resolved 
+9-Aug,502184,"Dosthuizen, Scott","Wall, Lisa",59244, $59.00 , $5.90 , resolved 
+7-Aug,502184,"Dosthuizen, Scott","Wall, Lisa",59244, $59.00 , $5.90 , resolved 
+10-Aug,502233,"shanearzian, Steven","Shahbazian, Steven",58395, $59.00 , $5.90 , resolved 
+11-Aug,502292,"Nguyen, Phuong","Tran, Phuong",59001, $59.00 , $5.90 , resolved 
+10-Aug,502238,"Freland, Patricis","Ireland, Patrick",91762, $59.00 , $5.90 , resolved 
+11-Aug,502238,"Freland, Patricis","Ireland, Patrick",91762, $59.00 , $5.90 , resolved 
+16-Aug,502480,"Cleveland, Laveda","Beheshti, Amanda",98411, $59.00 , $5.90 , resolved 
+15-Aug,103042,"Schailis, Mosal","Mogal, Sohail",54208, $20.00 , $2.00 , resolved 
+12-Aug,502282,"Aux, Rene",Rene Saux,55345, $59.00 , $5.90 , resolved 
+13-Aug,502292,"Nguyen, Phuong","Tran, Phuong",59001, $59.00 , $5.90 , resolved 
+13-Aug,502346,"Bandler, Derek","Halliday, Ryan",63867, $59.00 , $5.90 , resolved 
+1-Aug,103854,"Braki, Asaf",,, $59.00 , $5.90 , gone 
+1-Aug,103908,"Giovara, Jiovanna",,, $59.00 , $5.90 , gone 
+6-Aug,103985,"Chen, Shangsin",,, $59.00 , $5.90 , gone 
+7-Aug,502160,"Otis, Cynne",,, $59.00 , $5.90 , gone 
+9-Aug,502234,"Orian, Ross",,, $59.00 , $5.90 , gone 
+10-Aug,502146,"Park, Yong",,, $59.00 , $5.90 , gone 
+11-Aug,502281,"Harrington, Mike","Matthew, Weigand",40517, $59.00 , $5.90 , resolved 
+11-Aug,502282,"Aux, Rene",Rene Saux,55345, $59.00 , $5.90 , resolved 
+11-Aug,502146,"Park, Yong",,, $59.00 , $5.90 , gone 
+12-Aug,502282,"Aux, Rene",Rene Saux,55345, $59.00 , $5.90 , resolved 
+13-Aug,502292,"Nguyen, Phuong","Tran, Phuong",59001, $59.00 , $5.90 , resolved 
+13-Aug,502346,"Bandler, Derek","Halliday, Ryan",63867, $20.00 , $2.00 , resolved 
+15-Aug,502434,"Velez, Angel",,, $59.00 , $5.90 , unresolved 
+15-Aug,103042,"Schailis, Mosal","Mogal, Sohail",54208, $59.00 , $5.90 , resolved 
+15-Aug,502249,"Swerson, Jery",,, $59.00 , $5.90 , unresolved 
+15-Aug,502418,"Gahz, Michelle",,, $59.00 , $5.90 , unresolved 
+16-Aug,502480,"Cleveland, Laveda","Beheshti, Amanda",98411, $59.00 , $5.90 , resolved 
+16-Aug,502486,"Bussche, Mary",,, $59.00 , $5.90 , unresolved 
+16-Aug,502455,"Charles, Thomas",,, $59.00 , $5.90 , unresolved 

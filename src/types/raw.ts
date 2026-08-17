@@ -11,6 +11,7 @@ export type RawCell = unknown;
 
 /** A row from the "Missed Parking" table, keyed by its Excel header text. */
 export interface RawMissedParkingRow {
+  'Incident ID'?: RawCell;
   Date?: RawCell;
   Name?: RawCell;
   Folio?: RawCell;
@@ -30,6 +31,7 @@ export interface RawMissedParkingRow {
 
 /** A row from the "Hot Cars" table, keyed by its Excel header text. */
 export interface RawHotCarRow {
+  'Incident ID'?: RawCell;
   Date?: RawCell;
   Ticket?: RawCell;
   'Ticket Name'?: RawCell;

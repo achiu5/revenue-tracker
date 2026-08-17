@@ -1,0 +1,4 @@
+Date,Name,Folio,Rate,Tax,Charged,Checked Out,Status
+8/8/2026,"Clerou, John",60950, $59.00 , $5.90 ,No,Yes,unresolved
+8/1/2026,"Shaheen, Mohamed",58496, $59.00 , $5.90 ,Yes,Yes,resolved
+8/1/2026,"Sun, Kevin - REBATE HAAS",59661, $59.00 , $5.90 ,Yes,Yes,resolved

@@ -286,7 +286,7 @@ export function normalizeMissedParkingRow(
   );
 
   return {
-    caseId: `MP-${String(ctx.rowIndex + 1).padStart(4, '0')}`,
+    caseId: normText(row['Incident ID']) ?? `MP-${String(ctx.rowIndex + 1).padStart(4, '0')}`,
     caseType: CaseType.MISSED_PARKING,
     dateReported,
     ticketNumber: null,
@@ -354,7 +354,7 @@ export function normalizeHotCarRow(row: RawHotCarRow, ctx: RowContext): ValetCas
   );
 
   return {
-    caseId: `HT-${String(ctx.rowIndex + 1).padStart(4, '0')}`,
+    caseId: normText(row['Incident ID']) ?? `HT-${String(ctx.rowIndex + 1).padStart(4, '0')}`,
     caseType: CaseType.HOT_TICKET,
     dateReported,
     ticketNumber,

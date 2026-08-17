@@ -6,13 +6,13 @@
  */
 
 import type { ValetDataSource } from './dataSource';
-import { MockDataSource } from './mockDataSource';
+import { ProcessedDataSource } from './processedDataSource';
 
 let instance: ValetDataSource | null = null;
 
 export function getDataSource(): ValetDataSource {
   if (!instance) {
-    instance = new MockDataSource();
+    instance = new ProcessedDataSource();
 
     // --- Live configuration (uncomment once the app registration exists) ---
     // instance = new GraphDataSource({
