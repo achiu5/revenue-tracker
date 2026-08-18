@@ -119,7 +119,7 @@ reads a reassuring number while older cases quietly rot outside the window.
 
 | Chart | Why this form |
 |---|---|
-| Balance area + flow bars, two stacked panels | The balance is a *stock* (~$1,000), daily flows are a *flow* (~$60). One axis squashes the flows; a second y-axis would let the two be scaled independently, which is how these charts mislead. Two panels, shared x. |
+| Missed-revenue area + flow bars, two stacked panels | The running total is a *stock* (thousands), daily flows are a *flow* (~$60). One axis squashes the flows; a second y-axis would let the two be scaled independently, which is how these charts mislead. Two panels, shared x, with an explicit rule between them so the axes don't read as one scale. |
 | Category: horizontal bars | Two categories, two measures ($ and case count). A pie shows one measure and forces an angle comparison to do it. |
 | Aging: ordered bars, single blue ramp | Buckets are ordinal magnitude, not identity. Older reads darker without painting the UI red. |
 | Resolution time: median line + IQR band | A mean hides the case that sat 24 days — the one worth investigating. |
@@ -133,6 +133,161 @@ with a direct text label — series color never carries meaning alone anywhere.
 Entry animations are disabled everywhere: a re-filtered dashboard should show
 numbers immediately, and Recharts' rAF-driven reveal never fires in a
 backgrounded tab, leaving charts permanently blank.
+
+---
+
+## The ETL pipeline
+
+```bash
+python run_etl.py     # data/raw/** -> data/processed/**
+```
+
+Two raw layouts feed one canonical dataset:
+
+| Source | Layout | Status comes from |
+|---|---|---|
+| `data/raw/hot_tickets.csv`, `missed_parking.csv` | flat, one incident type per file | the row's own `Status` column |
+| `data/raw/monthly/*.csv` | **two tables side by side in one sheet** | **the file name** |
+
+Add a new month by dropping its CSV into `data/raw/monthly/` — the file name
+carries both the period and the outcome, so no config change is needed.
+
+### The monthly workbook format
+
+```
+row 0   MISSED PARKING,,,,,,, ,HOT TICKET,,,,,,,,
+row 1   DATE,NAME,FOLIO,RATE,tax,CHARGED,C/O RVS FOLIO,,DATE,TICKET,TICKET NAME,...
+row 2+  ...missed-parking block... , <spacer> , ...hot-ticket block...
+...
+footer  MISSED VALET LOG POSTINGS / HOT TICKET CURRENT BALANCE / TOTAL POTENTIAL MISSED REVENUE
+```
+
+The two blocks are independent — a line may hold a hot ticket and no missed
+parking, or the reverse — so the sheet cannot be read one record per line. Each
+block is sliced out separately by `etl/monthly.py` and normalized to the same
+column vocabulary as the flat exports.
+
+**Disposition comes from the file name**, per the operational workflow:
+
+* `...(Completed).csv` → the car was found and the charge posted → **recovered**
+* anything else (`...(MONTH).csv`) → still on the list when the month closed →
+  never matched, never will be → **realized loss** (`Gone`)
+
+A monthly workbook is a month-end close-out, so its outstanding list is final:
+those cars were never resolved. They are booked as lost, not as a live backlog —
+otherwise thousands of dollars sit in "currently recoverable" forever and the
+queue looks actionable when there is nothing left to work.
+
+For a month **still in progress** that is wrong: those cases are genuinely open.
+List the period in `OPEN_PERIODS` in `etl/config.py` (e.g. `{"08 AUGUST"}`) and
+its rows stay `Unresolved`; remove it once the month closes.
+
+The per-row `CHARGED` cells in these exports are only patchily filled, so the
+file name is authoritative. Rows whose own cell disagrees are **flagged**, not
+reconciled, so a person can decide which is right.
+
+Rows with a blank date are dated to the end of their reporting period and
+flagged as inferred. Left undated they fall out of every date-scoped view — not
+open, not reportable as closed — and their dollars disappear from the dashboard
+entirely.
+
+### Reconciliation against the sheets' own totals
+
+The monthly sheets end with hand-maintained balances. Those are not incidents,
+but they are a free checksum, so the pipeline parses them and compares each
+block against its own footer. Three of the four blocks currently reconcile to
+the cent; the fourth is reported as a variance rather than quietly absorbed:
+
+```
+06 JUNE(MONTH).csv  hot tickets rows sum to $1,427.80 but the sheet footer
+                    reports $1,492.70 (variance $-64.90)
+```
+
+This check also settled how `# OF NIGHTS` should be treated: July's footer of
+$2,466.20 is exactly 38 rows x $64.90 *including* the row marked 2 nights, so
+the column is **not** a billing multiplier. Multi-night rows are surfaced as a
+quality note instead, in case the extra night was never billed.
+
+### Two reasons a ticket number repeats — handled oppositely
+
+1. **Within one sheet** — extra nights of the same stay. The flat exports write
+   one row per night, so amounts are **summed** (ticket 103845 -> 4 nights ->
+   $259.60).
+2. **Across sheets** — the same ticket carried forward month to month until
+   someone matched it. Exactly **one record survives**, the furthest through
+   the workflow (Found beats Gone beats Unresolved), dated at its earliest
+   sighting so open-case aging measures from when the car was actually parked.
+
+Summing case 2 would book the same unpaid ticket once per report it appeared
+on — the precise double-count these reports exist to expose. Ticket 102861
+appears on three sheets and collapses to one charged incident.
+
+Missed-parking rows are keyed on date + folio and merged by the same rule, so
+which copy survives never depends on the order files happened to be read.
+
+### The three-way ledger
+
+Every incident's amount lands in exactly one bucket, and validation enforces
+that `recovered + outstanding + lost == total`:
+
+| Bucket | Meaning | Current |
+|---|---|---|
+| `recovered_amount` | charge posted | $8,752.70 |
+| `outstanding_loss` | **still open and still collectible** — the number to act on | $389.40 |
+| `lost_revenue` | never matched, charge never posted — realized loss | $3,764.20 |
+
+"Not charged" covers two states with opposite meaning to the business, and
+collapsing them is what made the ETL and the dashboard disagree: the UI has
+always treated `Gone` as written off, so the ETL's old single `outstanding_loss`
+reported dollars the dashboard simultaneously showed as $0 at risk. Splitting
+them makes both sides tell the same story — the Overview's "current potential
+revenue loss" now equals `outstanding_loss` exactly.
+
+### Missed revenue vs. revenue at risk
+
+The running line on "Revenue loss over time" is **missed revenue**: parking
+revenue that was never collected, cumulative. It rises when a charge goes
+unposted and falls **only** when money actually arrives, or when an amount
+proves never to have been owed (a park package, or a duplicate of an incident
+already counted).
+
+A write-off does *not* bring it down. Closing a case because the car is gone is
+not the same as getting paid — the revenue is still missed, permanently. An
+earlier version of this chart subtracted write-offs as though they cleared the
+balance, which drew a line falling to zero across months where nothing was
+recovered at all.
+
+That makes it a different measure from the "current potential revenue loss" KPI,
+and both are needed:
+
+| | Question it answers | All time |
+|---|---|---|
+| Missed revenue (chart line) | How much have we failed to collect? | $4,153.60 |
+| Current potential revenue loss (KPI) | How much can we still go get? | $389.40 |
+
+The chart's tooltip carries the still-collectible slice for each day so the two
+never look contradictory.
+
+### Park package
+
+`PARK PACKAGE` in the CHARGED column is a fourth outcome: parking was bundled
+into the room rate, so nothing was ever owed. It resolves with $0 recovered and
+$0 outstanding. Folding it into "Not Charged" would book phantom revenue loss;
+folding it into "Charged" would overstate recovery.
+
+### Validation
+
+`python run_etl.py` fails loudly rather than publishing a bad dataset. Beyond
+schema and duplicate-id checks it asserts that every date lands in 2000-2100,
+that status vocabularies match the TypeScript contract, that no incident is
+both recovered and outstanding, and that `recovered + outstanding == total`.
+
+The date window exists because of a real failure: `parse_date` leaned on the
+datetime library's fallback year for bare "6-Jun" values. pandas 2 filled in
+1900 and pandas 3 fills in year 1, so a version bump silently moved 169 of 197
+dates two millennia into the past. Nothing raised, every row still parsed, and
+open-case aging became a six-figure day count. The parser now supplies the
+reporting year explicitly and never relies on a library default.
 
 ---
 

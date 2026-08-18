@@ -10,9 +10,11 @@ import {
 
 function resolutionStatus(row: CanonicalIncident): ResolutionStatus {
   if (row.charge_status === 'Charged') return ResolutionStatus.RESOLVED_CHARGED;
+  // Resolved, but $0 recovered — closed without any revenue changing hands.
+  if (row.charge_status === 'No Charge Due') return ResolutionStatus.RESOLVED_NO_CHARGE;
+  if (row.operational_status === 'Gone') return ResolutionStatus.WRITTEN_OFF;
   if (row.charge_status === 'Not Charged') return ResolutionStatus.OPEN;
   if (row.operational_status === 'Unresolved') return ResolutionStatus.OPEN;
-  if (row.operational_status === 'Gone') return ResolutionStatus.WRITTEN_OFF;
   if (row.operational_status === 'Found') return ResolutionStatus.INVESTIGATING;
   return ResolutionStatus.OPEN;
 }
@@ -20,6 +22,7 @@ function resolutionStatus(row: CanonicalIncident): ResolutionStatus {
 function chargeStatusText(row: CanonicalIncident): string {
   if (row.charge_status === 'Charged') return 'Yes';
   if (row.charge_status === 'Not Charged') return 'No';
+  if (row.charge_status === 'No Charge Due') return 'No';
   return '';
 }
 
@@ -30,7 +33,11 @@ function guestStatusText(row: CanonicalIncident): string {
 }
 
 function resolutionDate(row: CanonicalIncident): string {
-  if (row.charge_status === 'Charged' || row.operational_status === 'Gone') {
+  if (
+    row.charge_status === 'Charged' ||
+    row.charge_status === 'No Charge Due' ||
+    row.operational_status === 'Gone'
+  ) {
     return row.date ?? '';
   }
   return '';

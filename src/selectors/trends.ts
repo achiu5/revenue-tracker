@@ -85,7 +85,7 @@ export function buildComparison(
 ): ComparisonRow[] {
   const rows: Array<Omit<ComparisonRow, 'delta' | 'percentDelta'>> = [
     {
-      metric: 'New revenue at risk',
+      metric: 'Newly missed revenue',
       current: current.newAtRisk,
       previous: previous.newAtRisk,
       format: 'currency',

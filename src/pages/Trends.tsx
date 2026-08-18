@@ -208,8 +208,8 @@ export function TrendsPage() {
         </Card>
 
         <Card
-          title="Outstanding balance"
-          subtitle="Whether the total unresolved exposure is growing or shrinking"
+          title="Missed revenue"
+          subtitle="Revenue never collected — rises with new leakage, falls only on recovery"
           actions={
             <div className="segmented" role="group" aria-label="Granularity">
               {(
@@ -442,7 +442,7 @@ export function TrendsPage() {
                           title={row.label}
                           rows={[
                             {
-                              label: 'New at risk',
+                              label: 'Newly missed',
                               value: formatCurrency(row.newAtRisk),
                               color: 'var(--series-hot)',
                             },

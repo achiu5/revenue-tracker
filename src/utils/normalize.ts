@@ -30,8 +30,8 @@ import type {
 import { daysBetween, parseSpreadsheetDate, startOfDay, today } from './date';
 import { parseMoney, roundCents } from './money';
 
-/** Sales tax on parking. Used only to validate the tax cell, never to overwrite it. */
-export const EXPECTED_TAX_RATE = 0.0825;
+/** Parking tax rate. Used only to validate the tax cell, never to overwrite it. */
+export const EXPECTED_TAX_RATE = 0.1;
 const TAX_TOLERANCE = 0.02; // dollars
 
 // ---------------------------------------------------------------------------
@@ -385,23 +385,17 @@ export function normalizeHotCarRow(row: RawHotCarRow, ctx: RowContext): ValetCas
  * Flag duplicates across the whole set. Runs after per-row normalization
  * because a duplicate is a property of the collection, not of a row.
  *
- * Two independent checks:
- *  - same ticket number appearing more than once
- *  - same folio + date + amount, which catches a row pasted twice
+ * Same ticket number is intentionally allowed: a car can remain for multiple
+ * nights under one valet ticket. The ETL consolidates those rows before the UI
+ * sees them.
  *
  * Mutates in place; every member of a duplicate group is flagged, since we
  * cannot know which one is the original.
  */
 export function flagDuplicates(cases: ValetCase[]): void {
-  const byTicket = new Map<string, ValetCase[]>();
   const bySignature = new Map<string, ValetCase[]>();
 
   for (const c of cases) {
-    if (c.ticketNumber) {
-      const list = byTicket.get(c.ticketNumber) ?? [];
-      list.push(c);
-      byTicket.set(c.ticketNumber, list);
-    }
     if (c.folio && c.dateReported) {
       const sig = `${c.caseType}|${c.folio}|${c.dateReported.getTime()}|${roundCents(
         c.rate + c.tax,
@@ -409,16 +403,6 @@ export function flagDuplicates(cases: ValetCase[]): void {
       const list = bySignature.get(sig) ?? [];
       list.push(c);
       bySignature.set(sig, list);
-    }
-  }
-
-  for (const group of byTicket.values()) {
-    if (group.length > 1) {
-      for (const c of group) {
-        if (!c.qualityFlags.includes(DataQualityFlag.DUPLICATE_TICKET)) {
-          c.qualityFlags.push(DataQualityFlag.DUPLICATE_TICKET);
-        }
-      }
     }
   }
 

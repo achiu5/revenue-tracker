@@ -1,54 +1,200 @@
-incident_id,incident_type,date,name,ticket_number,fosse_reservation_name,folio,rate,tax,total_amount,operational_status,charge_status,recovered_amount,outstanding_loss,source_file
-HT-20260816-502455,Hot Ticket,2026-08-16,"Charles, Thomas",502455,,,59.0,5.9,64.9,Unresolved,Unknown,,,hot_tickets.csv
-HT-20260816-502480,Hot Ticket,2026-08-16,"Beheshti, Amanda",502480,"Beheshti, Amanda",98411,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260816-502486,Hot Ticket,2026-08-16,"Bussche, Mary",502486,,,59.0,5.9,64.9,Unresolved,Unknown,,,hot_tickets.csv
-HT-20260815-103042,Hot Ticket,2026-08-15,"Mogal, Sohail",103042,"Mogal, Sohail",54208,20.0,2.0,22.0,Found,Unknown,,,hot_tickets.csv
-HT-20260815-502249,Hot Ticket,2026-08-15,"Swerson, Jery",502249,,,59.0,5.9,64.9,Unresolved,Unknown,,,hot_tickets.csv
-HT-20260815-502418,Hot Ticket,2026-08-15,"Gahz, Michelle",502418,,,59.0,5.9,64.9,Unresolved,Unknown,,,hot_tickets.csv
-HT-20260815-502434,Hot Ticket,2026-08-15,"Velez, Angel",502434,,,59.0,5.9,64.9,Unresolved,Unknown,,,hot_tickets.csv
-HT-20260813-502292,Hot Ticket,2026-08-13,"Tran, Phuong",502292,"Tran, Phuong",59001,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260813-502346,Hot Ticket,2026-08-13,"Halliday, Ryan",502346,"Halliday, Ryan",63867,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260812-502282,Hot Ticket,2026-08-12,Rene Saux,502282,Rene Saux,55345,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260811-502146,Hot Ticket,2026-08-11,"Park, Yong",502146,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-HT-20260811-502238,Hot Ticket,2026-08-11,"Ireland, Patrick",502238,"Ireland, Patrick",91762,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260811-502281,Hot Ticket,2026-08-11,"Matthew, Weigand",502281,"Matthew, Weigand",40517,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260811-502282,Hot Ticket,2026-08-11,Rene Saux,502282,Rene Saux,55345,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260811-502292,Hot Ticket,2026-08-11,"Tran, Phuong",502292,"Tran, Phuong",59001,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260810-502146,Hot Ticket,2026-08-10,"Park, Yong",502146,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-HT-20260810-502233,Hot Ticket,2026-08-10,"Shahbazian, Steven",502233,"Shahbazian, Steven",58395,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260810-502238,Hot Ticket,2026-08-10,"Ireland, Patrick",502238,"Ireland, Patrick",91762,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260809-502184,Hot Ticket,2026-08-09,"Wall, Lisa",502184,"Wall, Lisa",59244,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260809-502226,Hot Ticket,2026-08-09,"An, Pham",502226,"An, Pham",54417,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260809-502230,Hot Ticket,2026-08-09,"Chary, Shyam",502230,"Chary, Shyam",58597,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260809-502234,Hot Ticket,2026-08-09,"Orian, Ross",502234,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-HT-20260808-502184,Hot Ticket,2026-08-08,"Wall, Lisa",502184,"Wall, Lisa",59244,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260808-502218,Hot Ticket,2026-08-08,"Bleier, Serena",502218,"Bleier, Serena",91611,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-MP-20260808-60950,Missed Parking,2026-08-08,"Clerou, John",,,60950,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,missed_parking.csv
-HT-20260807-502160,Hot Ticket,2026-08-07,"Otis, Cynne",502160,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-HT-20260807-502175,Hot Ticket,2026-08-07,"Michael, Bytnar",502175,"Michael, Bytnar",61094,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260807-502184,Hot Ticket,2026-08-07,"Wall, Lisa",502184,"Wall, Lisa",59244,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260806-103336,Hot Ticket,2026-08-06,"Varshney, Isha",103336,"Varshney, Isha",57529,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260806-103985,Hot Ticket,2026-08-06,"Chen, Shangsin",103985,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-HT-20260806-502143,Hot Ticket,2026-08-06,"Burns, Daniel",502143,"Burns, Daniel",61081,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260805-103960,Hot Ticket,2026-08-05,"Marta, Kelly",103960,"Marta, Kelly",58252,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260805-103967,Hot Ticket,2026-08-05,"Khan Tandeebh, Jack",103967,,63040,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260804-103845,Hot Ticket,2026-08-04,"Madleinacoray, Annamena",103845,"Madleinacoray, Annamena",59843,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260804-103878,Hot Ticket,2026-08-04,"Zhao, Michael",103878,"Zhao, Michael",61571,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260804-103967,Hot Ticket,2026-08-04,"Khan Tandeebh, Jack",103967,,57655,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260803-103845,Hot Ticket,2026-08-03,"Madleinacoray, Annamena",103845,"Madleinacoray, Annamena",59843,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260802-100225,Hot Ticket,2026-08-02,"Volkova, N",100225,,60265,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260802-103845,Hot Ticket,2026-08-02,"Madleinacoray, Annamena",103845,"Madleinacoray, Annamena",59843,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260802-103924,Hot Ticket,2026-08-02,"Horn, Amy",103924,,56947,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260802-103927,Hot Ticket,2026-08-02,"Meyer, Andrew",103927,"Meyer, Andrew",59927,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103827,Hot Ticket,2026-08-01,"Brown, Brandon",103827,,62150,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103845,Hot Ticket,2026-08-01,"Madleinacoray, Annamena",103845,"Madleinacoray, Annamena",59843,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103854,Hot Ticket,2026-08-01,"Braki, Asaf",103854,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-HT-20260801-103874,Hot Ticket,2026-08-01,"Talal, Alandejan",103874,,61333,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103880,Hot Ticket,2026-08-01,"Solomon, Glen",103880,,51693,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103883,Hot Ticket,2026-08-01,"Bellkin, Hunter",103883,,62445,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103894,Hot Ticket,2026-08-01,"Insa, Dasmane",103894,,62656,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103900,Hot Ticket,2026-08-01,"Smivanadan, Terri",103900,,62612,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103902,Hot Ticket,2026-08-01,"Philip, Karl",103902,,57618,59.0,5.9,64.9,Found,Unknown,,,hot_tickets.csv
-HT-20260801-103908,Hot Ticket,2026-08-01,"Giovara, Jiovanna",103908,,,59.0,5.9,64.9,Gone,Unknown,,,hot_tickets.csv
-MP-20260801-58496,Missed Parking,2026-08-01,"Shaheen, Mohamed",,,58496,59.0,5.9,64.9,Found,Charged,64.9,0.0,missed_parking.csv
-MP-20260801-59661,Missed Parking,2026-08-01,"Sun, Kevin - REBATE HAAS",,,59661,59.0,5.9,64.9,Found,Charged,64.9,0.0,missed_parking.csv
+incident_id,incident_type,date,name,ticket_number,fosse_reservation_name,folio,rate,tax,total_amount,operational_status,charge_status,recovered_amount,outstanding_loss,lost_revenue,source_file
+HT-20260816-502455,Hot Ticket,2026-08-16,"Charles, Thomas",502455,,,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,0.0,hot_tickets.csv
+HT-20260816-502480,Hot Ticket,2026-08-16,"Beheshti, Amanda",502480,"Beheshti, Amanda",98411,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260816-502486,Hot Ticket,2026-08-16,"Bussche, Mary",502486,,,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,0.0,hot_tickets.csv
+HT-20260815-502249,Hot Ticket,2026-08-15,"Swerson, Jery",502249,,,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,0.0,hot_tickets.csv
+HT-20260815-502418,Hot Ticket,2026-08-15,"Gahz, Michelle",502418,,,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,0.0,hot_tickets.csv
+HT-20260815-502434,Hot Ticket,2026-08-15,"Velez, Angel",502434,,,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,0.0,hot_tickets.csv
+HT-20260813-502346,Hot Ticket,2026-08-13,"Halliday, Ryan",502346,"Halliday, Ryan",63867,79.0,7.9,86.9,Found,Charged,86.9,0.0,0.0,hot_tickets.csv
+HT-20260811-502281,Hot Ticket,2026-08-11,"Matthew, Weigand",502281,"Matthew, Weigand",40517,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260811-502282,Hot Ticket,2026-08-11,Rene Saux,502282,Rene Saux,55345,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,hot_tickets.csv
+HT-20260811-502292,Hot Ticket,2026-08-11,"Tran, Phuong",502292,"Tran, Phuong",59001,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,hot_tickets.csv
+HT-20260810-502146,Hot Ticket,2026-08-10,"Park, Yong",502146,,,118.0,11.8,129.8,Gone,Not Charged,0.0,0.0,129.8,hot_tickets.csv
+HT-20260810-502233,Hot Ticket,2026-08-10,"Shahbazian, Steven",502233,"Shahbazian, Steven",58395,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260810-502238,Hot Ticket,2026-08-10,"Ireland, Patrick",502238,"Ireland, Patrick",91762,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,hot_tickets.csv
+HT-20260809-502226,Hot Ticket,2026-08-09,"An, Pham",502226,"An, Pham",54417,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260809-502230,Hot Ticket,2026-08-09,"Chary, Shyam",502230,"Chary, Shyam",58597,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260809-502234,Hot Ticket,2026-08-09,"Orian, Ross",502234,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,hot_tickets.csv
+HT-20260808-502218,Hot Ticket,2026-08-08,"Bleier, Serena",502218,"Bleier, Serena",91611,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+MP-20260808-60950,Missed Parking,2026-08-08,"Clerou, John",,,60950,59.0,5.9,64.9,Unresolved,Not Charged,0.0,64.9,0.0,missed_parking.csv
+HT-20260807-502160,Hot Ticket,2026-08-07,"Otis, Cynne",502160,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,hot_tickets.csv
+HT-20260807-502175,Hot Ticket,2026-08-07,"Michael, Bytnar",502175,"Michael, Bytnar",61094,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260807-502184,Hot Ticket,2026-08-07,"Wall, Lisa",502184,"Wall, Lisa",59244,177.0,17.7,194.7,Found,Charged,194.7,0.0,0.0,hot_tickets.csv
+HT-20260806-103336,Hot Ticket,2026-08-06,"Varshney, Isha",103336,"Varshney, Isha",57529,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260806-103985,Hot Ticket,2026-08-06,"Chen, Shangsin",103985,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,hot_tickets.csv
+HT-20260806-502143,Hot Ticket,2026-08-06,"Burns, Daniel",502143,"Burns, Daniel",61081,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260805-103960,Hot Ticket,2026-08-05,"Marta, Kelly",103960,"Marta, Kelly",58252,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260804-103878,Hot Ticket,2026-08-04,"Zhao, Michael",103878,"Zhao, Michael",61571,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260804-103967,Hot Ticket,2026-08-04,"Khan Tandeebh, Jack",103967,,63040,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,hot_tickets.csv
+HT-20260802-100225,Hot Ticket,2026-08-02,"Volkova, N",100225,,60265,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260802-103924,Hot Ticket,2026-08-02,"Horn, Amy",103924,,56947,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260802-103927,Hot Ticket,2026-08-02,"Meyer, Andrew",103927,"Meyer, Andrew",59927,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103854,Hot Ticket,2026-08-01,"Braki, Asaf",103854,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,hot_tickets.csv
+HT-20260801-103874,Hot Ticket,2026-08-01,"Talal, Alandejan",103874,,61333,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+MP-20260801-58496,Missed Parking,2026-08-01,"Shaheen, Mohamed",,,58496,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,missed_parking.csv
+MP-20260801-59661,Missed Parking,2026-08-01,"Sun, Kevin - REBATE HAAS",,,59661,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,missed_parking.csv
+HT-20260731-103803,Hot Ticket,2026-07-31,"Ulep, Chris",103803,"Ulep, Chris",99832,,,,Found,Charged,,,,07 JULY(Completed).csv
+HT-20260731-103822,Hot Ticket,2026-07-31,"Sun, Kevin",103822,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260801-103827,Hot Ticket,2026-07-31,"Brown, Brandon",103827,,62150,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103845,Hot Ticket,2026-07-31,"Madleinacoray, Annamena",103845,"Madleinacoray, Annamena",59843,236.0,23.6,259.6,Found,Charged,259.6,0.0,0.0,hot_tickets.csv
+HT-20260801-103880,Hot Ticket,2026-07-31,"Solomon, Glen",103880,,51693,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103883,Hot Ticket,2026-07-31,"Bellkin, Hunter",103883,,62445,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103894,Hot Ticket,2026-07-31,"Insa, Dasmane",103894,,62656,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103900,Hot Ticket,2026-07-31,"Smivanadan, Terri",103900,,62612,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103902,Hot Ticket,2026-07-31,"Philip, Karl",103902,,57618,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,hot_tickets.csv
+HT-20260801-103908,Hot Ticket,2026-07-31,"Giovara, Jiovanna",103908,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,hot_tickets.csv
+HT-20260730-103061,Hot Ticket,2026-07-30,"Regan, Jhonny",103061,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260730-103247,Hot Ticket,2026-07-30,"Meija, Wilson",103247,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260730-103708,Hot Ticket,2026-07-30,"Cuerasimenko, Isaroslav",103708,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+MP-20260730-53789,Missed Parking,2026-07-30,"Tada, Seigo",,,53789,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260729-103752,Hot Ticket,2026-07-29,"Hohmar, Eilen",103752,,57553,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260729-103763,Hot Ticket,2026-07-29,"Arslanovic, Dzeneta",103763,"Arslanovic, Dzeneta",61085,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260728-103685,Hot Ticket,2026-07-28,"Cho, Erica",103685,,51666,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260728-103725,Hot Ticket,2026-07-28,"Cood, Ankush",103725,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260728-103744,Hot Ticket,2026-07-28,"Chen, Kuan Kang",103744,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260815-103042,Hot Ticket,2026-07-28,"Mogal, Sohail",103042,"Mogal, Sohail",54208,79.0,7.9,86.9,Found,Charged,86.9,0.0,0.0,hot_tickets.csv
+HT-20260727-103603,Hot Ticket,2026-07-27,"Parell, Bob/Jennifer",103603,,61449,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260727-103706,Hot Ticket,2026-07-27,"Bandigari, Praveen",103706,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260727-103715,Hot Ticket,2026-07-27,"Vanberow, Paul",103715,,58133,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,07 JULY(Completed).csv
+MP-20260727-96067,Missed Parking,2026-07-27,"Saxena, Pawan",,,96067,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+MP-20260726-54714,Missed Parking,2026-07-26,"Athanas, Leia",,,54714,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+MP-20260726-59803,Missed Parking,2026-07-26,"Monteswillis, Courtney",,,59803,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260725-103622,Hot Ticket,2026-07-25,"Jaluria, Samir",103622,"Jaluria, Samir",59958,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260725-103642,Hot Ticket,2026-07-25,"Bum, Kim",103642,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260725-103647,Hot Ticket,2026-07-25,"Horack, Andrew",103647,"Horack, Andrew",61260,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260724-103550,Hot Ticket,2026-07-24,"Kitts, Karen",103550,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260724-103590,Hot Ticket,2026-07-24,"Vasquez, Feliziano",103590,,59716,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+MP-A95AAD5BC0,Missed Parking,2026-07-23,"Hailing, Son",,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260720-103421,Hot Ticket,2026-07-20,"Zhang, Fiona",103421,"Zhang, Fiona",57250,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260719-101136,Hot Ticket,2026-07-19,"Khairzadah, Hena",101136,"Khairzadah, Hena",60279,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260719-103458,Hot Ticket,2026-07-19,"Firpo, Sarah",103458,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260718-103407,Hot Ticket,2026-07-18,"Connie, Angela",103407,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260718-103413,Hot Ticket,2026-07-18,Ashather Saif,103413,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260718-103414,Hot Ticket,2026-07-18,"Zhan, Vanessa",103414,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260717-103370,Hot Ticket,2026-07-17,"Mopps, Roszoe",103370,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+MP-20260717-54208,Missed Parking,2026-07-17,Mogal Sohail,,,54208,20.0,2.0,22.0,Found,Charged,22.0,0.0,0.0,07 JULY(Completed).csv
+MP-20260717-57456,Missed Parking,2026-07-17,"Swanson, Jessica",,,57456,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260716-103342,Hot Ticket,2026-07-16,"Laven, Lauren",103342,,58596,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260716-103351,Hot Ticket,2026-07-16,"Virag, Khara",103351,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260715-103136,Hot Ticket,2026-07-15,"Ganan, matthew",103136,"Ganan, matthew",59229,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260715-103255,Hot Ticket,2026-07-15,"Down, Pritts",103255,"Down, Pritts",90026,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260715-103278,Hot Ticket,2026-07-15,"Brooks, Laura",103278,"Brooks, Laura",55597,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260715-103321,Hot Ticket,2026-07-15,"Gomez, Kristina",103321,"Gomez, Kristina",55014,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260715-103338,Hot Ticket,2026-07-15,"Velez, Manuel",103338,,,118.0,11.8,129.8,Gone,Not Charged,0.0,0.0,129.8,07 JULY(MONTH).csv
+HT-20260715-103339,Hot Ticket,2026-07-15,"Mendez, Sandra",103339,"Mendez, Sandra",55645,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260715-103343,Hot Ticket,2026-07-15,"Laven, Lonen",103343,,57339,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260713-103259,Hot Ticket,2026-07-13,"Banraub, Tim",103259,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260713-103279,Hot Ticket,2026-07-13,barrow,103279,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260713-103298,Hot Ticket,2026-07-13,Felix Gumez,103298,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260713-103305,Hot Ticket,2026-07-13,"Shez, Radhan",103305,,,118.0,11.8,129.8,Gone,Not Charged,0.0,0.0,129.8,07 JULY(MONTH).csv
+MP-20260713-58501,Missed Parking,2026-07-13,"Hunt, Peter",,,58501,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260711-103215,Hot Ticket,2026-07-11,"Tyce, Jenni",103215,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260711-103220,Hot Ticket,2026-07-11,"Manjure, Sami",103220,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260711-103248,Hot Ticket,2026-07-11,"Mac, Harveey",103248,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260710-103207,Hot Ticket,2026-07-10,"Byrne, Biu",103207,,99216,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+MP-20260710-58472,Missed Parking,2026-07-10,"Wang, Chuan",,,58472,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+MP-20260710-59496,Missed Parking,2026-07-10,"Stahl, Skylar",,,59496,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260709-103186,Hot Ticket,2026-07-09,"Aronson, Jonathan",103186,,95329,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260708-103029,Hot Ticket,2026-07-08,"Muntz, Howard",103029,,55913,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,07 JULY(Completed).csv
+HT-20260708-103126,Hot Ticket,2026-07-08,"Crowen, Dan",103126,,53625,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-102232,Hot Ticket,2026-07-07,"Moore, Lillian",102232,"Moore, Lillian",54723,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-103071,Hot Ticket,2026-07-07,"Malik, Gaurav",103071,"Malik, Gaurav",55313,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-103091,Hot Ticket,2026-07-07,"Khuong, Teresa",103091,"Khuong, Teresa",58075,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-103108,Hot Ticket,2026-07-07,"Detton, Rebecca",103108,,58187,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-103125,Hot Ticket,2026-07-07,"Jensen, Chaystal",103125,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260707-103129,Hot Ticket,2026-07-07,"Madrigal, Jimmy",103129,"Madrigal, Jimmy",55264,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-103130,Hot Ticket,2026-07-07,"Shoemaker, Forrest",103130,"Shoemaker, Forrest",96970,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-103141,Hot Ticket,2026-07-07,"Gering, Joe",103141,"Gering, Joe",55383,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260707-500925,Hot Ticket,2026-07-07,"Loashmandoes, Meeta",500925,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+MP-20260707-58427,Missed Parking,2026-07-07,"Houle, Lori",,,58427,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260706-102274,Hot Ticket,2026-07-06,"Pritts, Dawn",102274,"Pritts, Dawn",90026,20.0,2.0,22.0,Found,Charged,22.0,0.0,0.0,07 JULY(Completed).csv
+HT-20260705-103057,Hot Ticket,2026-07-05,"reddhatat, V",103057,,54112,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260705-103062,Hot Ticket,2026-07-05,"Lxie, Duprig",103062,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260705-103086,Hot Ticket,2026-07-05,"Buzilsei, Pam",103086,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260705-103096,Hot Ticket,2026-07-05,Chan. Lin,103096,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260704-103015,Hot Ticket,2026-07-04,"Kim, Dong",103015,"Kim, Dong",57980,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260704-103027,Hot Ticket,2026-07-04,"Stein, Katrina",103027,"Stein, Katrina",57759,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260704-103036,Hot Ticket,2026-07-04,"Magde, David",103036,"Magde, David",89874,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260704-103039,Hot Ticket,2026-07-04,"Kessler, Rachel",103039,"Kessler, Rachel",50986,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260704-103047,Hot Ticket,2026-07-04,"Rodriguez, Dorothy",103047,"Rodriguez, Dorothy",52930,59.0,5.9,64.9,Found,No Charge Due,0.0,0.0,0.0,07 JULY(Completed).csv
+HT-20260703-101874,Hot Ticket,2026-07-03,"Dunna, Sai\Jagann",101874,"Dunna, Sai\Jagann",52965,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260703-103026,Hot Ticket,2026-07-03,"Lopez, Ruth",103026,,56062,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260702-102929,Hot Ticket,2026-07-02,"Lopzig, Erica",102929,,55032,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260702-102938,Hot Ticket,2026-07-02,"Parthasarthy, Nambi Krishnan",102938,"Parthasarthy, Nambi Krishnan",51874,15.0,1.5,16.5,Found,Charged,16.5,0.0,0.0,07 JULY(Completed).csv
+HT-20260701-102917,Hot Ticket,2026-07-01,"Samor, Tellie",102917,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,07 JULY(MONTH).csv
+HT-20260701-102980,Hot Ticket,2026-07-01,"Johnson, Keyonna",102980,"Johnson, Keyonna",58359,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260701-102981,Hot Ticket,2026-07-01,"Johnson, Keyonna",102981,"Johnson, Keyonna",58359,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+HT-20260630-102965,Hot Ticket,2026-06-30,"Hunng, Stuart",102965,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-DCC73C0801,Hot Ticket,2026-06-30,"Mondiceli, Reyis",,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260629-102288,Hot Ticket,2026-06-29,"De Los Angeles, Matthew",102288,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260628-102922,Hot Ticket,2026-06-28,"Santos, Amanda",102922,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260628-102924,Hot Ticket,2026-06-28,"Lee, Lang",102924,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260628-104019,Hot Ticket,2026-06-28,"Mondicelli, Leyis",104019,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260627-102907,Hot Ticket,2026-06-27,"Jamid, Repding",102907,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260626-102832,Hot Ticket,2026-06-26,"Guinto, Jon",102832,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260626-102870,Hot Ticket,2026-06-26,"Chong, Ying",102870,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260701-102861,Hot Ticket,2026-06-26,"Bookseller, Sange",102861,"Bookseller, Sange",54161,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,07 JULY(Completed).csv
+MP-20260626-50269,Missed Parking,2026-06-26,"Sasai, Kylee",,,50269,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+MP-20260626-55386,Missed Parking,2026-06-26,"Tobar, Christopher",,,55386,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260625-102702,Hot Ticket,2026-06-25,"Liu, Crystal",102702,,,118.0,11.8,129.8,Gone,Not Charged,0.0,0.0,129.8,06 JUNE(MONTH).csv
+HT-20260624-102787,Hot Ticket,2026-06-24,"Ditto, Benjamin",102787,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260623-102706,Hot Ticket,2026-06-23,"Roberson, Gizelle",102706,"Roberson, Gizelle",52036,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260623-102772,Hot Ticket,2026-06-23,"Pasani, Anthony",102772,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260622-102605,Hot Ticket,2026-06-22,"Heyne, Lisa",102605,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260622-102724,Hot Ticket,2026-06-22,"Nayyar, Sachin",102724,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260622-102729,Hot Ticket,2026-06-22,"De la Rosa, Giamelli",102729,,52042,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260622-102751,Hot Ticket,2026-06-22,"Jiang, Dong",102751,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260622-102753,Hot Ticket,2026-06-22,"Rabara, Lynette",102753,"Rabara, Lynette",72047,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260620-102624,Hot Ticket,2026-06-20,"Smith, Tray",102624,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260620-102630,Hot Ticket,2026-06-20,"Paran, Jessica",102630,"Paran, Jessica",54874,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260620-102682,Hot Ticket,2026-06-20,"Chang, Grang",102682,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+MP-20260620-85922,Missed Parking,2026-06-20,"Miller, David",,,85922,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260619-55407,Missed Parking,2026-06-19,"Delafuente, Cesar",,,55407,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260619-85922,Missed Parking,2026-06-19,"Miller, David",,,85922,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260619-95727,Missed Parking,2026-06-19,"Chu, Jeffrey",,,95727,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260618-95540,Missed Parking,2026-06-18,"Landergan, Harshitha",,,95540,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260617-102586,Hot Ticket,2026-06-17,"Grew, Paula",102586,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260617-52631,Missed Parking,2026-06-17,"Moore, Michael",,,52631,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260617-54243,Missed Parking,2026-06-17,"Gulledge, Adam",,,54243,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260617-55407,Missed Parking,2026-06-17,"Delafuente, Cesar",,,55407,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102397,Hot Ticket,2026-06-16,"Ballou, Douglas",102397,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102494,Hot Ticket,2026-06-16,"Wong, Katherine",102494,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102499,Hot Ticket,2026-06-16,"Rey, Sujoy",102499,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102507,Hot Ticket,2026-06-16,"Ju, Rafal",102507,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102515,Hot Ticket,2026-06-16,"Kahlon, Grabirl",102515,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102520,Hot Ticket,2026-06-16,"Manson, Curt",102520,,,118.0,11.8,129.8,Found,Charged,129.8,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102524,Hot Ticket,2026-06-16,"Rubin, Chelsea",102524,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102551,Hot Ticket,2026-06-16,"Hooker, Howard",102551,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260616-102552,Hot Ticket,2026-06-16,"Jiuzhou, Shao",102552,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260615-102476,Hot Ticket,2026-06-15,"Maico, Sehafler",102476,,55660,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260615-102521,Hot Ticket,2026-06-15,"Smith, Victoria",102521,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260615-102526,Hot Ticket,2026-06-15,"Amoeda, Alfreda",102526,,84032,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260615-52631,Missed Parking,2026-06-15,"Moore, Michael",,,52631,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260615-77829,Missed Parking,2026-06-15,"Varshney, Isha",,,77829,15.0,1.5,16.5,Found,Charged,16.5,0.0,0.0,06 JUNE(Completed).csv
+HT-20260614-102498,Hot Ticket,2026-06-14,"Gypta, Shrupy",102498,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260613-102402,Hot Ticket,2026-06-13,"Lewis, Don",102402,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260613-102432,Hot Ticket,2026-06-13,"Vetlik, Joe",102432,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260613-102443,Hot Ticket,2026-06-13,"Padilla, Jeffery",102443,,,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260613-39450,Missed Parking,2026-06-13,"Adalja, Sunil",,,39450,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260611-102334,Hot Ticket,2026-06-11,"Zanna, Brian",102334,,50573,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260611-102366,Hot Ticket,2026-06-11,"Wu, Si",102366,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260611-102380,Hot Ticket,2026-06-11,"Wang, Raymond",102380,,50539,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260611-102381,Hot Ticket,2026-06-11,"Peralta, Aimee",102381,,98690,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260611-102382,Hot Ticket,2026-06-11,"Ni, Limain",102382,,5037,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260611-96710,Missed Parking,2026-06-11,"Nguyen, Duoc",,,96710,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+MP-20260610-54770,Missed Parking,2026-06-10,"Kumar, Shreya",,,54770,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260609-102243,Hot Ticket,2026-06-09,"huong, Stuart",102243,,54936,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260609-102248,Hot Ticket,2026-06-09,"Young, Lynn",102248,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-20260609-102258,Hot Ticket,2026-06-09,"Cossee, Patricia",102258,,54599,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260609-102314,Hot Ticket,2026-06-09,"Bonney, William",102314,,51360,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260609-102325,Hot Ticket,2026-06-09,"Igol, Craig",102325,,51089,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260608-102296,Hot Ticket,2026-06-08,"Macmahan, David",102296,,52767,,,,Found,Charged,,,,06 JUNE(Completed).csv
+MP-20260608-91619,Missed Parking,2026-06-08,"Milevoj, Emil",,,91619,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260607-100784,Hot Ticket,2026-06-07,"parthasarthy, namby",100784,"parthasarthy, namby",,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260607-102247,Hot Ticket,2026-06-07,"Saimon, Analee",102247,,77183,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260606-102210,Hot Ticket,2026-06-06,"Pelz, Kim",102210,,53007,59.0,5.9,64.9,Found,Charged,64.9,0.0,0.0,06 JUNE(Completed).csv
+HT-20260606-102223,Hot Ticket,2026-06-06,"Chen, Zixuan",102223,,,59.0,5.9,64.9,Gone,Not Charged,0.0,0.0,64.9,06 JUNE(MONTH).csv
+HT-5152E7E029,Hot Ticket,2026-06-06,"alvarezmartinez, rafael",,"alvarezmartinez, rafael",50200,,,,Found,Charged,,,,06 JUNE(Completed).csv
+HT-20260605-102188,Hot Ticket,2026-06-05,"Obum, Albert",102188,,50718,,,,Found,Charged,,,,06 JUNE(Completed).csv
+MP-20260605-50678,Missed Parking,2026-06-05,"Wilson, Alexandra",,,50678,,,,Found,Charged,,,,06 JUNE(Completed).csv
+MP-20260604-95268,Missed Parking,2026-06-04,"Abusaa, Alex",,,95268,,,,Found,Charged,,,,06 JUNE(Completed).csv

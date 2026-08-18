@@ -3,19 +3,24 @@
  *
  * Two stacked panels over a shared x-axis rather than one chart:
  *
- *   top    — outstanding balance (a STOCK: dollars still unresolved)
- *   bottom — daily flows (a FLOW: dollars added and cleared each period)
+ *   top    — missed revenue (a STOCK: dollars never collected, running total)
+ *   bottom — daily flows (a FLOW: dollars newly missed and recovered each day)
  *
  * These are both dollars but they are not the same quantity, and they differ by
- * an order of magnitude — a single balance sits near $1,000 while a day's
+ * an order of magnitude — the running total sits in the thousands while a day's
  * activity is $60. Plotting them together squashes the flows into the baseline;
  * giving them a second y-axis would let the two encodings be scaled
  * independently, which is exactly how a chart like this misleads. Two panels
  * keep each measure readable at its own scale while the shared x-axis preserves
  * the alignment that makes cause and effect visible.
  *
- * The flow panel draws additions upward and clearances downward, so it reads as
- * a ledger and the balance panel above reads as the running total.
+ * The flow panel draws newly missed revenue upward and recoveries downward, so
+ * it reads as a ledger and the panel above reads as the running total.
+ *
+ * Note what does NOT appear as a downward bar: a case written off because the
+ * car is gone. That closes the case but collects nothing, so it never reduces
+ * missed revenue. Only money actually charged to a folio — or an amount that
+ * proves never to have been owed — brings the line down.
  */
 
 import { useMemo } from 'react';
@@ -46,10 +51,10 @@ interface RevenueLossChartProps {
 }
 
 interface ChartRow extends TimePoint {
-  /** Negative so clearances render below the flow panel's zero line. */
-  clearedNegative: number;
-  /** Recovered plus written-off: total exposure removed. */
-  clearedTotal: number;
+  /** Negative so recoveries render below the flow panel's zero line. */
+  recoveredNegative: number;
+  /** Everything that reduces missed revenue in this bucket. */
+  reducedTotal: number;
 }
 
 /** One tooltip serves both panels, so hovering either shows the full picture. */
@@ -67,12 +72,12 @@ function renderTooltip(props: {
       title={formatFullDate(point.date)}
       rows={[
         {
-          label: 'Outstanding balance',
-          value: formatCurrency(point.netOutstanding),
+          label: 'Missed revenue',
+          value: formatCurrency(point.missedRevenue),
           color: 'var(--series-missed)',
         },
         {
-          label: 'New at risk',
+          label: 'Newly missed',
           value: formatCurrency(point.newAtRisk),
           color: 'var(--series-hot)',
         },
@@ -81,17 +86,28 @@ function renderTooltip(props: {
           value: formatCurrency(point.recovered),
           color: 'var(--series-recovered)',
         },
+        ...(point.notOwed > 0
+          ? [
+              {
+                label: 'Never owed',
+                value: formatCurrency(point.notOwed),
+                color: 'var(--ink-muted)',
+              },
+            ]
+          : []),
         ...(point.writtenOff > 0
           ? [
               {
-                label: 'Closed uncollected',
+                label: 'Written off (stays missed)',
                 value: formatCurrency(point.writtenOff),
                 color: 'var(--ink-muted)',
               },
             ]
           : []),
       ]}
-      note={`${point.newCases} new · ${point.resolvedCases} closed`}
+      note={`${point.newCases} new · ${point.resolvedCases} closed · still collectible ${formatCurrency(
+        point.stillCollectible,
+      )}`}
     />
   );
 }
@@ -105,8 +121,8 @@ export function RevenueLossChart({
     () =>
       data.map((p) => ({
         ...p,
-        clearedTotal: p.recovered + p.writtenOff,
-        clearedNegative: -(p.recovered + p.writtenOff),
+        reducedTotal: p.recovered + p.notOwed,
+        recoveredNegative: -(p.recovered + p.notOwed),
       })),
     [data],
   );
@@ -125,7 +141,7 @@ export function RevenueLossChart({
    */
   const flowDomain = useMemo<[number, number]>(() => {
     const peak = Math.max(
-      ...rows.map((r) => Math.max(r.newAtRisk, r.clearedTotal)),
+      ...rows.map((r) => Math.max(r.newAtRisk, r.reducedTotal)),
       1,
     );
     const padded = peak * 1.05;
@@ -149,13 +165,13 @@ export function RevenueLossChart({
     <div>
       <ChartLegend
         items={[
-          { label: 'Outstanding balance', color: 'var(--series-missed)', shape: 'square' },
-          { label: 'New at risk', color: 'var(--series-hot)', shape: 'square' },
-          { label: 'Cleared', color: 'var(--series-recovered)', shape: 'square' },
+          { label: 'Missed revenue', color: 'var(--series-missed)', shape: 'square' },
+          { label: 'Newly missed', color: 'var(--series-hot)', shape: 'square' },
+          { label: 'Recovered', color: 'var(--series-recovered)', shape: 'square' },
         ]}
       />
 
-      {/* --- Panel 1: the balance still outstanding --- */}
+      {/* --- Panel 1: the running total of revenue never collected --- */}
       <div style={{ height: balanceHeight, marginTop: 'var(--sp-4)' }}>
         <ResponsiveContainer width="100%" height="100%">
           <AreaChart data={rows} margin={{ top: 8, right: 8, bottom: 0, left: 0 }}>
@@ -181,7 +197,7 @@ export function RevenueLossChart({
             <Area
               {...NO_ANIM}
               type="monotone"
-              dataKey="netOutstanding"
+              dataKey="missedRevenue"
               stroke="var(--series-missed)"
               strokeWidth={LINE_WIDTH}
               fill="url(#balanceFill)"
@@ -192,11 +208,31 @@ export function RevenueLossChart({
         </ResponsiveContainer>
       </div>
 
-      {/* --- Panel 2: what moved the balance --- */}
+      {/* --- Panel 2: what moved it ---
+          The two panels carry different scales, so they get an explicit rule
+          and label between them. Without the break the flow axis's ticks read
+          as a continuation of the running-total axis above, and "$400, $818"
+          looks like one broken scale. */}
+      {!balanceOnly && (
+        <div
+          style={{
+            borderTop: '1px solid var(--border)',
+            marginTop: 'var(--sp-3)',
+            paddingTop: 'var(--sp-1)',
+          }}
+        >
+          <p
+            className="eyebrow"
+            style={{ paddingLeft: 2, marginBottom: 'var(--sp-1)' }}
+          >
+            Daily change
+          </p>
+        </div>
+      )}
       {!balanceOnly && (
         <div style={{ height: flowHeight }}>
           <ResponsiveContainer width="100%" height="100%">
-            {/* No stacking: additions and clearances sit on opposite sides of
+            {/* No stacking: additions and recoveries sit on opposite sides of
                 zero, so they never overlap and a stack adds nothing but a
                 geometry pass that Recharts gets wrong for signed values. */}
             <BarChart
@@ -232,7 +268,7 @@ export function RevenueLossChart({
               />
               <Bar
               {...NO_ANIM}
-                dataKey="clearedNegative"
+                dataKey="recoveredNegative"
                 fill="var(--series-recovered)"
                 radius={[0, 0, 3, 3]}
                 maxBarSize={10}

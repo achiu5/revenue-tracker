@@ -212,7 +212,7 @@ export function OverviewPage() {
         <div className="grid-2-1">
           <Card
             title="Revenue loss over time"
-            subtitle="New exposure against recoveries, and the balance still outstanding"
+            subtitle="Revenue never collected, and what moves it day to day"
             actions={
               <div className="segmented" role="group" aria-label="Filter chart by case type">
                 {(
@@ -253,8 +253,8 @@ export function OverviewPage() {
                   {formatCurrency(kpis.netChange)}
                 </strong>
                 {' · '}
-                {formatCurrency(kpis.newAtRisk)} added across {kpis.newCases} cases,{' '}
-                {formatCurrency(kpis.clearedAtRisk)} cleared
+                {formatCurrency(kpis.newAtRisk)} newly missed across {kpis.newCases}{' '}
+                cases, {formatCurrency(kpis.revenueRecovered)} recovered
               </span>
             }
           >

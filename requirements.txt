@@ -1,0 +1,9 @@
+# The ETL pipeline (run_etl.py) needs pandas.
+#   python -m venv .venv && .venv/bin/pip install -r requirements.txt
+#   .venv/bin/python run_etl.py
+#
+# Pinned to >=2.0 because the date parser relies on pandas' own parsing for
+# fully-specified dates. It no longer relies on the library's fallback year for
+# bare "6-Jun" values, which differed between pandas 2 (1900) and 3 (year 1) and
+# silently shifted every such date; see etl/transform.py:parse_date.
+pandas>=2.0
